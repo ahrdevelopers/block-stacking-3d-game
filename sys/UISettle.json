@@ -1,0 +1,265 @@
+{
+    "type": "View",
+    "props": {
+        "width": 720,
+        "top": 0,
+        "right": 0,
+        "left": 0,
+        "height": 1280,
+        "bottom": 0
+    },
+    "compId": 2,
+    "child": [
+        {
+            "type": "Image",
+            "props": {
+                "y": 0,
+                "x": 0,
+                "top": 0,
+                "skin": "game/s8.png",
+                "right": 0,
+                "left": 0,
+                "bottom": 0,
+                "sizeGrid": "10,10,10,10"
+            },
+            "compId": 98
+        },
+        {
+            "type": "Sprite",
+            "props": {
+                "y": 218,
+                "x": 145,
+                "var": "gameover_txt",
+                "width": 469,
+                "texture": "game/s2.png",
+                "height": 86
+            },
+            "compId": 101
+        },
+        {
+            "type": "Image",
+            "props": {
+                "y": 750,
+                "x": 215,
+                "width": 290,
+                "var": "Prg",
+                "skin": "game/s0.png",
+                "height": 46
+            },
+            "compId": 103,
+            "child": [
+                {
+                    "type": "Image",
+                    "props": {
+                        "y": 0,
+                        "x": 0,
+                        "width": 290,
+                        "skin": "game/s5.png",
+                        "height": 55,
+                        "sizeGrid": "5,5,5,5"
+                    },
+                    "compId": 104,
+                    "child": [
+                        {
+                            "type": "Image",
+                            "props": {
+                                "y": 0,
+                                "x": 0,
+                                "width": 290,
+                                "skin": "game/s0.png",
+                                "renderType": "mask",
+                                "height": 46
+                            },
+                            "compId": 105
+                        }
+                    ]
+                },
+                {
+                    "type": "Text",
+                    "props": {
+                        "y": 3,
+                        "x": 4,
+                        "width": 38,
+                        "var": "TimeT",
+                        "valign": "middle",
+                        "text": "0",
+                        "height": 41,
+                        "fontSize": 26,
+                        "color": "#000000",
+                        "align": "center",
+                        "runtime": "laya.display.Text"
+                    },
+                    "compId": 106
+                },
+                {
+                    "type": "Text",
+                    "props": {
+                        "y": -520,
+                        "x": -69,
+                        "width": 477,
+                        "valign": "middle",
+                        "text": "Revive？",
+                        "height": 85,
+                        "fontSize": 80,
+                        "color": "#ffffff",
+                        "bold": true,
+                        "align": "center",
+                        "runtime": "laya.display.Text"
+                    },
+                    "compId": 102
+                }
+            ]
+        },
+        {
+            "type": "Image",
+            "props": {
+                "x": 360,
+                "width": 324,
+                "var": "BtnRevive",
+                "skin": "game/s7.png",
+                "height": 104,
+                "bottom": 333,
+                "anchorY": 0.5,
+                "anchorX": 0.5,
+                "sizeGrid": "0,10,0,10"
+            },
+            "compId": 99,
+            "child": [
+                {
+                    "type": "Text",
+                    "props": {
+                        "y": 21,
+                        "x": 60,
+                        "width": 202,
+                        "valign": "middle",
+                        "text": "Revive",
+                        "height": 60,
+                        "fontSize": 42,
+                        "color": "#ffffff",
+                        "bold": true,
+                        "align": "center",
+                        "runtime": "laya.display.Text"
+                    },
+                    "compId": 100
+                },
+                {
+                    "type": "Image",
+                    "props": {
+                        "y": 22,
+                        "x": 10,
+                        "width": 55,
+                        "var": "VOS",
+                        "skin": "game/vedio.png",
+                        "height": 55
+                    },
+                    "compId": 107
+                },
+                {
+                    "type": "Sprite",
+                    "props": {
+                        "y": 0,
+                        "x": 100,
+                        "width": 80,
+                        "texture": "common/gg.png",
+                        "name": "FL",
+                        "height": 96
+                    },
+                    "compId": 111
+                },
+                {
+                    "type": "Image",
+                    "props": {
+                        "width": 324,
+                        "skin": "game/s5.png",
+                        "renderType": "mask",
+                        "height": 104,
+                        "sizeGrid": "5,5,5,5"
+                    },
+                    "compId": 112
+                }
+            ]
+        },
+        {
+            "type": "Text",
+            "props": {
+                "y": 440,
+                "x": 214,
+                "width": 292,
+                "var": "ThisT",
+                "valign": "middle",
+                "text": "Score：00",
+                "height": 54,
+                "fontSize": 34,
+                "color": "#ffffff",
+                "bold": true,
+                "align": "center",
+                "runtime": "laya.display.Text"
+            },
+            "compId": 109
+        },
+        {
+            "type": "Text",
+            "props": {
+                "y": 370,
+                "x": 214,
+                "width": 292,
+                "var": "BestT",
+                "valign": "middle",
+                "text": "历史最高：00",
+                "height": 54,
+                "fontSize": 34,
+                "color": "#fb2f2d",
+                "bold": true,
+                "align": "center",
+                "runtime": "laya.display.Text"
+            },
+            "compId": 110
+        },
+        {
+            "type": "Image",
+            "props": {
+                "width": 180,
+                "var": "BtnHome",
+                "skin": "game/s4.png",
+                "height": 180,
+                "centerY": 20,
+                "centerX": 0,
+                "anchorY": 0.5,
+                "anchorX": 0.5
+            },
+            "compId": 108
+        },
+        {
+            "type": "Image",
+            "props": {
+                "visible": false,
+                "var": "MoreGame",
+                "top": 411,
+                "skin": "moregame.png",
+                "right": 12
+            },
+            "compId": 116,
+            "child": [
+                {
+                    "type": "Script",
+                    "props": {
+                        "runtime": "script/Game/UI/SQMoreGame.ts"
+                    },
+                    "compId": 117
+                }
+            ]
+        }
+    ],
+    "loadList": [
+        "game/s8.png",
+        "game/s2.png",
+        "game/s0.png",
+        "game/s5.png",
+        "game/s7.png",
+        "game/vedio.png",
+        "common/gg.png",
+        "game/s4.png",
+        "moregame.png"
+    ],
+    "loadList3D": []
+}

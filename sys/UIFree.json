@@ -1,0 +1,372 @@
+{
+    "type": "View",
+    "props": {
+        "width": 720,
+        "top": 0,
+        "right": 0,
+        "left": 0,
+        "height": 1280,
+        "bottom": 0
+    },
+    "compId": 2,
+    "child": [
+        {
+            "type": "Image",
+            "props": {
+                "top": 0,
+                "skin": "game/s8.png",
+                "right": 0,
+                "left": 0,
+                "bottom": 0,
+                "sizeGrid": "10,10,10,10"
+            },
+            "compId": 3
+        },
+        {
+            "type": "Image",
+            "props": {
+                "x": 120,
+                "skin": "game/f1.png",
+                "bottom": 522
+            },
+            "compId": 12,
+            "child": [
+                {
+                    "type": "Image",
+                    "props": {
+                        "y": 565,
+                        "x": 240,
+                        "width": 255,
+                        "var": "BtnVedio",
+                        "skin": "game/s7.png",
+                        "height": 75,
+                        "anchorY": 0.5,
+                        "anchorX": 0.5,
+                        "sizeGrid": "0,10,0,10"
+                    },
+                    "compId": 6,
+                    "child": [
+                        {
+                            "type": "Text",
+                            "props": {
+                                "y": 6.5,
+                                "x": 38,
+                                "width": 178,
+                                "valign": "middle",
+                                "text": "Free",
+                                "height": 57,
+                                "fontSize": 35,
+                                "color": "#ffffff",
+                                "bold": true,
+                                "align": "center",
+                                "runtime": "laya.display.Text"
+                            },
+                            "compId": 13
+                        },
+                        {
+                            "type": "Image",
+                            "props": {
+                                "y": 15,
+                                "x": 17,
+                                "width": 42,
+                                "var": "VOS",
+                                "skin": "game/vedio.png",
+                                "height": 42
+                            },
+                            "compId": 15
+                        },
+                        {
+                            "type": "Image",
+                            "props": {
+                                "y": 0,
+                                "x": 100,
+                                "width": 61,
+                                "skin": "common/gg.png",
+                                "name": "FL",
+                                "height": 68
+                            },
+                            "compId": 16
+                        },
+                        {
+                            "type": "Image",
+                            "props": {
+                                "y": -1,
+                                "x": 0,
+                                "width": 255,
+                                "skin": "game/gb1.png",
+                                "renderType": "mask",
+                                "height": 75,
+                                "sizeGrid": "10,10,10,10"
+                            },
+                            "compId": 17
+                        }
+                    ]
+                },
+                {
+                    "type": "Text",
+                    "props": {
+                        "y": 320,
+                        "x": 90,
+                        "width": 300,
+                        "var": "ItemName",
+                        "valign": "middle",
+                        "text": "Name",
+                        "height": 46,
+                        "fontSize": 40,
+                        "color": "#ffffff",
+                        "align": "center",
+                        "runtime": "laya.display.Text"
+                    },
+                    "compId": 11
+                },
+                {
+                    "type": "Image",
+                    "props": {
+                        "y": 120,
+                        "x": 164,
+                        "width": 151,
+                        "var": "ItemIcon",
+                        "skin": "game/xg.png",
+                        "height": 140
+                    },
+                    "compId": 5
+                },
+                {
+                    "type": "Image",
+                    "props": {
+                        "x": 105,
+                        "visible": true,
+                        "var": "BtnRefuse",
+                        "skin": "logo/buxuyao.png",
+                        "bottom": -189,
+                        "width": 265.5,
+                        "height": 34.5
+                    },
+                    "compId": 18
+                },
+                {
+                    "type": "Image",
+                    "props": {
+                        "x": 240,
+                        "visible": false,
+                        "var": "AD1",
+                        "skin": "logo/yes.png",
+                        "bottom": -159,
+                        "anchorY": 0.5,
+                        "anchorX": 0.5
+                    },
+                    "compId": 14
+                },
+                {
+                    "type": "Box",
+                    "props": {
+                        "y": 306,
+                        "x": 118.5,
+                        "width": 200,
+                        "visible": false,
+                        "height": 30
+                    },
+                    "compId": 20,
+                    "child": [
+                        {
+                            "type": "Image",
+                            "props": {
+                                "skin": "logo/yu.png",
+                                "left": 0,
+                                "centerY": 0
+                            },
+                            "compId": 21
+                        },
+                        {
+                            "type": "Box",
+                            "props": {
+                                "x": -23,
+                                "width": 70,
+                                "var": "Tog",
+                                "height": 70,
+                                "centerY": -1
+                            },
+                            "compId": 22,
+                            "child": [
+                                {
+                                    "type": "Image",
+                                    "props": {
+                                        "skin": "logo/dian.png",
+                                        "centerY": 0,
+                                        "centerX": 0
+                                    },
+                                    "compId": 23
+                                }
+                            ]
+                        },
+                        {
+                            "type": "Image",
+                            "props": {
+                                "y": 2,
+                                "x": 40.5,
+                                "var": "watch",
+                                "skin": "logo/xuyao.png"
+                            },
+                            "compId": 24
+                        },
+                        {
+                            "type": "Image",
+                            "props": {
+                                "y": 2,
+                                "x": 54,
+                                "visible": false,
+                                "var": "nowatch",
+                                "skin": "logo/buxuyao.png"
+                            },
+                            "compId": 25
+                        }
+                    ]
+                },
+                {
+                    "type": "Box",
+                    "props": {
+                        "x": -1222,
+                        "width": 450,
+                        "visible": false,
+                        "var": "NativeRoot",
+                        "height": 110,
+                        "bottom": -141
+                    },
+                    "compId": 26,
+                    "child": [
+                        {
+                            "type": "Box",
+                            "props": {
+                                "y": 0,
+                                "x": 0,
+                                "width": 450,
+                                "name": "nativeNode",
+                                "height": 110
+                            },
+                            "compId": 27,
+                            "child": [
+                                {
+                                    "type": "Image",
+                                    "props": {
+                                        "width": 450,
+                                        "skin": "common/white.png",
+                                        "height": 110,
+                                        "sizeGrid": "20,20,20,20"
+                                    },
+                                    "compId": 28
+                                },
+                                {
+                                    "type": "Image",
+                                    "props": {
+                                        "width": 450,
+                                        "skin": "common/white.png",
+                                        "name": "Contant",
+                                        "height": 110,
+                                        "sizeGrid": "20,20,20,20"
+                                    },
+                                    "compId": 29
+                                },
+                                {
+                                    "type": "Image",
+                                    "props": {
+                                        "y": 5,
+                                        "x": 7,
+                                        "width": 100,
+                                        "skin": "common/white.png",
+                                        "name": "Icon",
+                                        "height": 100,
+                                        "sizeGrid": "20,20,20,20"
+                                    },
+                                    "compId": 30
+                                },
+                                {
+                                    "type": "Text",
+                                    "props": {
+                                        "y": 11,
+                                        "x": 124,
+                                        "width": 148,
+                                        "valign": "middle",
+                                        "text": "1123123123",
+                                        "name": "Title",
+                                        "height": 44,
+                                        "fontSize": 27,
+                                        "align": "left",
+                                        "runtime": "laya.display.Text"
+                                    },
+                                    "compId": 31
+                                },
+                                {
+                                    "type": "Text",
+                                    "props": {
+                                        "y": 67,
+                                        "x": 124,
+                                        "width": 182,
+                                        "valign": "middle",
+                                        "text": "54645654",
+                                        "name": "Des",
+                                        "height": 30,
+                                        "fontSize": 20,
+                                        "align": "left",
+                                        "runtime": "laya.display.Text"
+                                    },
+                                    "compId": 32
+                                },
+                                {
+                                    "type": "Image",
+                                    "props": {
+                                        "y": 90,
+                                        "x": 386,
+                                        "width": 64,
+                                        "skin": "common/guanggao.png",
+                                        "height": 20
+                                    },
+                                    "compId": 33
+                                }
+                            ]
+                        },
+                        {
+                            "type": "Box",
+                            "props": {
+                                "name": "defaultNode"
+                            },
+                            "compId": 34
+                        },
+                        {
+                            "type": "Image",
+                            "props": {
+                                "name": "Close"
+                            },
+                            "compId": 35
+                        },
+                        {
+                            "type": "Script",
+                            "props": {
+                                "runtime": "script/Game/UI/NativeAd2.ts"
+                            },
+                            "compId": 36
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "loadList": [
+        "game/s8.png",
+        "game/f1.png",
+        "game/s7.png",
+        "game/f2.png",
+        "game/vedio.png",
+        "common/gg.png",
+        "game/gb1.png",
+        "game/xg.png",
+        "logo/no.png",
+        "logo/yes.png",
+        "logo/yu.png",
+        "logo/dian.png",
+        "logo/xuyao.png",
+        "logo/buxuyao.png",
+        "common/white.png",
+        "common/guanggao.png"
+    ],
+    "loadList3D": []
+}

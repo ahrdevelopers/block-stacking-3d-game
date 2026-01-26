@@ -1,0 +1,86 @@
+{
+    "type": "View",
+    "props": {
+        "width": 720,
+        "top": 0,
+        "right": 0,
+        "left": 0,
+        "height": 1280,
+        "bottom": 0
+    },
+    "compId": 2,
+    "child": [
+        {
+            "type": "Image",
+            "props": {
+                "y": 0,
+                "x": 0,
+                "top": 0,
+                "skin": "game/bg.jpg",
+                "right": 0,
+                "left": 0,
+                "bottom": 0
+            },
+            "compId": 14
+        },
+        {
+            "type": "Image",
+            "props": {
+                "y": 350,
+                "x": 120,
+                "skin": "game/logo.png",
+                "width": 480,
+                "height": 234
+            },
+            "compId": 30
+        },
+        {
+            "type": "Image",
+            "props": {
+                "x": 135,
+                "width": 450,
+                "var": "Prg",
+                "skin": "game/r1.png",
+                "height": 36,
+                "bottom": 280
+            },
+            "compId": 16,
+            "child": [
+                {
+                    "type": "Image",
+                    "props": {
+                        "y": 0,
+                        "x": 0,
+                        "width": 449,
+                        "skin": "game/r2.png",
+                        "height": 30
+                    },
+                    "compId": 15,
+                    "child": [
+                        {
+                            "type": "Image",
+                            "props": {
+                                "y": 0,
+                                "x": 0,
+                                "width": 449,
+                                "skin": "common/white.png",
+                                "renderType": "mask",
+                                "height": 30,
+                                "sizeGrid": "20,20,20,20"
+                            },
+                            "compId": 29
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "loadList": [
+        "game/bg.jpg",
+        "game/10.png",
+        "game/r1.png",
+        "game/r2.png",
+        "common/white.png"
+    ],
+    "loadList3D": []
+}
